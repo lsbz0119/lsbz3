@@ -1,0 +1,15 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Smart Connections (자동 생성 인덱스, 재생성 가능)
+.smart-env/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# 대용량 첨부 파일 (필요 시 주석 해제)
+# Attachments/
